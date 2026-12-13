@@ -174,7 +174,7 @@ func parseUrl(urlObject any) (urlString string, section [2]float32, section_ref 
 					stage = COMPLETE
 				}
 			} else {
-				offset = int(urlObjectT[4].(float32))
+				offset = int(urlObjectT[4].(float64))
 			}
 
 		default:
